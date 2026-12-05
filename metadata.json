@@ -1,0 +1,6 @@
+{
+  "name": "NetVault",
+  "description": "Backup all device network settings into a portable .netvault file before a network reset, and restore or upload them back into system settings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">NetVault</string>
+    <string name="tab_backup">Backup</string>
+    <string name="tab_restore">Restore</string>
+    <string name="tab_vaults">Vaults</string>
+    <string name="hero_title">Pre-Reset Network Vault</string>
+    <string name="hero_subtitle">Snapshot Wi-Fi, DNS, proxy, IP, cellular &amp; Bluetooth settings into a portable .netvault file before resetting.</string>
+    <string name="action_download_vault">Download .netvault File</string>
+    <string name="action_upload_vault">Upload .netvault File</string>
+    <string name="action_refresh_scan">Refresh Live State</string>
+    <string name="action_open_reset_settings">Open System Reset Settings</string>
+    <string name="action_grant_permissions">Enable Full Scan</string>
+    <string name="action_add_wifi">Add Wi-Fi Credential</string>
+    <string name="action_apply_wifi_system">Save Wi-Fi to System</string>
+    <string name="action_apply_wifi_suggestions">Add App Wi-Fi Suggestions</string>
+    <string name="action_inspect_json">Inspect Raw File</string>
+</resources>
