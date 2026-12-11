@@ -439,6 +439,7 @@ class NetworkInspectorRepository(private val context: Context) {
         return InetAddress.getByAddress(bytes).hostAddress.orEmpty()
     }
 
+    @Suppress("DEPRECATION")
     private fun mapTelephonyNetworkType(type: Int): String {
         return when (type) {
             TelephonyManager.NETWORK_TYPE_NR -> "5G NR"
